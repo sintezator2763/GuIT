@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=GuIT
+Comment=Portable Git client
+Comment[ru]=Портативный клиент Git
+Exec=guit
+Icon=guit
+Terminal=false
+Categories=Development;RevisionControl;
+StartupWMClass=io.guit.GuIT

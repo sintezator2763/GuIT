@@ -1,0 +1,8 @@
+/target/
+/dist/
+.guit/
+*.AppImage
+/repositories/
+/.agents/
+/.aws/
+/.codex/

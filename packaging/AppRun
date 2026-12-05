@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+appdir=${APPDIR:-$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)}
+if [ -n "${APPIMAGE:-}" ]; then
+    root=$(CDPATH='' cd -P -- "$(dirname -- "$APPIMAGE")" && pwd)
+    export MESA_SHADER_CACHE_DIR="$root/.guit/cache"
+    export __GL_SHADER_DISK_CACHE_PATH="$root/.guit/cache"
+fi
+exec "$appdir/usr/bin/guit" "$@"
